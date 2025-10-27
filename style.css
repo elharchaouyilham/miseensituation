@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.div1{
+    justify-content: center;
+    align-items: center;
+   
+   
+ 
+}
+
+.section{
+ 
+}
+
+.div2{
+    background-color:white;
+    border: solid wheat ;
+   width: 30%;
+   justify-content: center;
+   align-items: center;
+
+}
+.div3{
+    display: grid;
+   grid-template-columns: 1fr 2fr;
+  gap:10px ;
+    
+
+}
